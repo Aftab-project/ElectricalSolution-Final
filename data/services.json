@@ -1,0 +1,288 @@
+{
+  "currency": "GBP",
+  "company": "Electrical Solution London",
+  "services": [
+    {
+      "slug": "electrical-installation-condition-report-eicr",
+      "title": "Electrical Installation Condition Report (EICR)",
+      "short": "Check your entire electrical system to ensure safety and compliance.",
+      "categories": [
+        {
+          "name": "For Residential Property",
+          "plans": [
+            {"label": "Studio Flat", "price": 79.99},
+            {"label": "1–2 bedrooms", "price": 99.99},
+            {"label": "3–4 bedrooms", "price": 119.99},
+            {"label": "5–6 bedrooms", "price": 149.99}
+          ]
+        },
+        {
+          "name": "For Commercial Property",
+          "plans": [
+            {"label": "1–5 circuits", "price": 149.99},
+            {"label": "6–10 circuits", "price": 199.99},
+            {"label": "11–20 circuits", "price": 249.99}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ev-charger-installation",
+      "title": "EV Charger Installation",
+      "short": "Fast and reliable home EV charger setup.",
+      "categories": [
+        {
+          "name": "For General Service",
+          "plans": [
+            {"label": "Installation Only", "price": 399.99}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fuse-box-installation",
+      "title": "Fuse Box Installation",
+      "short": "Upgrade or install your fuse box for safety and reliability.",
+      "categories": [
+        {
+          "name": "For Residential Property",
+          "plans": [
+            {"label": "Up to 6 Circuits", "price": 499.99},
+            {"label": "Up to 12 Circuits", "price": 599.00},
+            {"label": "Up to 16 Circuits", "price": 699.99}
+          ]
+        },
+        {
+          "name": "For Commercial Property",
+          "plans": [
+            {"label": "Up to 6 Circuits", "price": 699.99},
+            {"label": "Up to 12 Circuits", "price": 799.00},
+            {"label": "Up to 16 Circuits", "price": 899.00}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "portable-appliance-testing-pat",
+      "title": "Portable Appliance Testing (PAT)",
+      "short": "Test appliances to prevent hazards and keep your property safe.",
+      "categories": [
+        {
+          "name": "For Residential Property",
+          "plans": [
+            {"label": "1–10 items", "price": 59.99},
+            {"label": "11–20 items", "price": 79.99},
+            {"label": "21–40 items", "price": 99.99}
+          ]
+        },
+        {
+          "name": "For Commercial Property",
+          "plans": [
+            {"label": "1–10 items", "price": 79.99},
+            {"label": "11–20 items", "price": 99.99},
+            {"label": "21–30 items", "price": 119.99},
+            {"label": "Custom Plan (31 items)", "price": 121.99, "quantity": 31}
+          ]
+        }
+      ]
+    },
+
+    {
+      "slug": "emergency-lighting-certificates",
+      "title": "Emergency Lighting Certificates",
+      "short": "Test and certify emergency lighting for full compliance.",
+      "categories": [
+        {
+          "name": "For Residential Property",
+          "plans": [
+            {"label": "1–3 Emergency Lights", "price": 59.99},
+            {"label": "4–6 Emergency Lights", "price": 79.99},
+            {"label": "7–12 Emergency Lights", "price": 129.99},
+            {"label": "Custom Plan (13 lights)", "price": 149.99, "quantity": 13}
+          ]
+        },
+        {
+          "name": "For Commercial Property",
+          "plans": [
+            {"label": "1–3 Emergency Lights", "price": 79.99},
+            {"label": "4–6 Emergency Lights", "price": 99.99},
+            {"label": "7–12 Emergency Lights", "price": 149.99},
+            {"label": "Custom Plan (13 lights)", "price": 179.99, "quantity": 13}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "emergency-lighting-installation",
+      "title": "Emergency Lighting Installation",
+      "short": "Professional emergency lighting installation.",
+      "categories": [
+        {
+          "name": "For General Service",
+          "plans": [
+            {"label": "Installation Only (per light)", "price": 139.99, "quantity": 1}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fire-risk-assessment",
+      "title": "Fire Risk Assessment",
+      "short": "Identify risks and strengthen fire safety with a thorough assessment.",
+      "categories": [
+        {
+          "name": "For Residential Property",
+          "plans": [
+            {"label": "HMO Fire Risk Assessment", "price": 349.99},
+            {"label": "Standard Property Assessment", "price": 249.99}
+          ]
+        },
+        {
+          "name": "For Commercial Property",
+          "plans": [
+            {"label": "Commercial Property Assessment", "price": 399.99},
+            {"label": "Communal Area Assessment", "price": 299.99}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fire-alarm-certificates",
+      "title": "Fire Alarm Certificates",
+      "short": "Certify your fire alarm system to meet safety standards.",
+      "categories": [
+        {
+          "name": "For Residential Property",
+          "plans": [
+            {"label": "1–3 detectors", "price": 79.00},
+            {"label": "4–6 detectors", "price": 89.00},
+            {"label": "7–9 detectors", "price": 99.00},
+            {"label": "Custom Plan (10 detectors)", "price": 119.00, "quantity": 10}
+          ]
+        },
+        {
+          "name": "For Commercial Property",
+          "plans": [
+            {"label": "1–3 detectors", "price": 109.00},
+            {"label": "4–6 detectors", "price": 159.00},
+            {"label": "7–9 detectors", "price": 199.00},
+            {"label": "Custom Plan (10 detectors)", "price": 229.00, "quantity": 10}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fire-alarm-installation",
+      "title": "Fire Alarm Installation",
+      "short": "Reliable fire alarm installation by professionals.",
+      "categories": [
+        {
+          "name": "For General Service",
+          "plans": [
+            {"label": "Mains Smoke Alarms Installation", "price": 129.99}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fire-extinguisher-check",
+      "title": "Fire Extinguisher Check",
+      "short": "Ensure your fire extinguishers are ready when needed.",
+      "categories": [
+        {
+          "name": "For General Service",
+          "plans": [
+            {"label": "1–5 Extinguishers", "price": 59.99},
+            {"label": "6–10 Extinguishers", "price": 99.99},
+            {"label": "11–20 Extinguishers", "price": 149.99}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "asbestos-surveys",
+      "title": "Asbestos Surveys",
+      "short": "Identify asbestos risks with a professional survey and report.",
+      "categories": [
+        {
+          "name": "For Residential Property",
+          "plans": [
+            {"label": "Survey & Report (Quote Required)", "price": null}
+          ]
+        },
+        {
+          "name": "For Commercial Property",
+          "plans": [
+            {"label": "Survey & Report (Quote Required)", "price": null}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "boiler-servicing-and-repair",
+      "title": "Boiler Servicing & Repair",
+      "short": "Boiler servicing and repair visits with transparent diagnostics.",
+      "categories": [
+        {
+          "name": "For General Service",
+          "plans": [
+            {"label": "Service Visit (Quote Required)", "price": null}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy-performance-certificate",
+      "title": "Energy Performance Certificate",
+      "short": "EPC assessments with practical recommendations for improvement.",
+      "categories": [
+        {
+          "name": "For Residential Property",
+          "plans": [
+            {"label": "Assessment & Certificate (Quote Required)", "price": null}
+          ]
+        },
+        {
+          "name": "For Commercial Property",
+          "plans": [
+            {"label": "Assessment & Certificate (Quote Required)", "price": null}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gas-safety-certificates",
+      "title": "Gas Safety Certificates",
+      "short": "Gas safety inspections and certification for properties in London.",
+      "categories": [
+        {
+          "name": "For Residential Property",
+          "plans": [
+            {"label": "Inspection & Certificate (Quote Required)", "price": null}
+          ]
+        },
+        {
+          "name": "For Commercial Property",
+          "plans": [
+            {"label": "Inspection & Certificate (Quote Required)", "price": null}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "inventory-services",
+      "title": "Inventory Services",
+      "short": "Record your property’s condition and contents professionally.",
+      "categories": [
+        {
+          "name": "For General Service",
+          "plans": [
+            {"label": "Check‑in Report", "price": 129.99},
+            {"label": "Check‑out Report", "price": 159.99},
+            {"label": "Inventory Report", "price": 219.99}
+          ]
+        }
+      ]
+    }
+  ]
+}

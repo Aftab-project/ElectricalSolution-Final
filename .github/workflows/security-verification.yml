@@ -1,0 +1,25 @@
+name: Security Verification
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 6 * * *'
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run security verification script
+        shell: pwsh
+        env:
+          PROD_BASE_URL: ${{ secrets.PROD_BASE_URL }}
+        run: |
+          if ([string]::IsNullOrWhiteSpace($env:PROD_BASE_URL)) {
+            Write-Error "Missing PROD_BASE_URL secret."
+            exit 1
+          }
+
+          ./scripts/verify-security.ps1 -BaseUrl $env:PROD_BASE_URL -SkipValidSubmission

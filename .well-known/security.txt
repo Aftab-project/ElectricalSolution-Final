@@ -1,0 +1,6 @@
+Contact: mailto:hello@electricalsolution.co.uk
+Expires: 2027-04-10T23:59:59Z
+Preferred-Languages: en
+Canonical: https://www.electricalsolution.co.uk/.well-known/security.txt
+Policy: https://www.electricalsolution.co.uk/privacy.html
+Acknowledgments: https://www.electricalsolution.co.uk/contact.html
